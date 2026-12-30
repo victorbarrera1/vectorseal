@@ -1,0 +1,5 @@
+Measured with actual local inference (CPU PyTorch 2.3.1, Transformers 4.57.6, safetensors), pinned model commits, mean-mask pooling, L2 normalization, cosine ranking; 48 queries over 48 CC0 records.
+A/A: recall@1 0.792; recall@3 0.896; MRR 0.861
+B/B: recall@1 0.688; recall@3 0.792; MRR 0.749
+A/B: recall@1 0.771; recall@3 0.771; MRR 0.792
+These are narrow measurements on the included small synthetic knowledge-card corpus and are not general model-quality estimates.

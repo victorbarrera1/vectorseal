@@ -1,0 +1,787 @@
+{
+  "mode": "fixture",
+  "source": "fixture: deterministic hashed lexical vectors; not neural model output",
+  "corpus_size": 48,
+  "conditions": {
+    "A/A": {
+      "recall_at_1": 0.6875,
+      "recall_at_3": 0.8958333333333334,
+      "mrr": 0.795138888888889,
+      "queries": 48,
+      "details": [
+        {
+          "query": "Find similar documents from their numerical vectors.",
+          "top1": "card-01-02",
+          "relevant_rank": 1
+        },
+        {
+          "query": "What is vector-index in vector search?",
+          "top1": "card-01-01",
+          "relevant_rank": 1
+        },
+        {
+          "query": "What is vector-index in vector search?",
+          "top1": "card-01-01",
+          "relevant_rank": 1
+        },
+        {
+          "query": "What is vector-index in vector search?",
+          "top1": "card-01-01",
+          "relevant_rank": 1
+        },
+        {
+          "query": "What is vector-index in vector search?",
+          "top1": "card-01-01",
+          "relevant_rank": 1
+        },
+        {
+          "query": "What is vector-index in vector search?",
+          "top1": "card-01-01",
+          "relevant_rank": 1
+        },
+        {
+          "query": "Use cosine distance to rank semantically close embeddings.",
+          "top1": "card-02-02",
+          "relevant_rank": 1
+        },
+        {
+          "query": "What is cosine in vector search?",
+          "top1": "card-02-04",
+          "relevant_rank": 1
+        },
+        {
+          "query": "What is cosine in vector search?",
+          "top1": "card-02-04",
+          "relevant_rank": 1
+        },
+        {
+          "query": "What is cosine in vector search?",
+          "top1": "card-02-04",
+          "relevant_rank": 1
+        },
+        {
+          "query": "What is cosine in vector search?",
+          "top1": "card-02-04",
+          "relevant_rank": 1
+        },
+        {
+          "query": "What is cosine in vector search?",
+          "top1": "card-02-04",
+          "relevant_rank": 1
+        },
+        {
+          "query": "Normalize embedding magnitude before cosine comparison.",
+          "top1": "card-03-02",
+          "relevant_rank": 1
+        },
+        {
+          "query": "What is normalization in vector search?",
+          "top1": "card-01-01",
+          "relevant_rank": 3
+        },
+        {
+          "query": "What is normalization in vector search?",
+          "top1": "card-01-01",
+          "relevant_rank": 3
+        },
+        {
+          "query": "What is normalization in vector search?",
+          "top1": "card-01-01",
+          "relevant_rank": 3
+        },
+        {
+          "query": "What is normalization in vector search?",
+          "top1": "card-01-01",
+          "relevant_rank": 3
+        },
+        {
+          "query": "What is normalization in vector search?",
+          "top1": "card-01-01",
+          "relevant_rank": 3
+        },
+        {
+          "query": "Sentence embeddings combine token states with attention masks.",
+          "top1": "card-04-02",
+          "relevant_rank": 1
+        },
+        {
+          "query": "What is pooling in vector search?",
+          "top1": "card-04-01",
+          "relevant_rank": 1
+        },
+        {
+          "query": "What is pooling in vector search?",
+          "top1": "card-04-01",
+          "relevant_rank": 1
+        },
+        {
+          "query": "What is pooling in vector search?",
+          "top1": "card-04-01",
+          "relevant_rank": 1
+        },
+        {
+          "query": "What is pooling in vector search?",
+          "top1": "card-04-01",
+          "relevant_rank": 1
+        },
+        {
+          "query": "What is pooling in vector search?",
+          "top1": "card-04-01",
+          "relevant_rank": 1
+        },
+        {
+          "query": "Pin the encoder weights to a specific model commit.",
+          "top1": "card-05-02",
+          "relevant_rank": 1
+        },
+        {
+          "query": "What is revision in vector search?",
+          "top1": "card-01-01",
+          "relevant_rank": 5
+        },
+        {
+          "query": "What is revision in vector search?",
+          "top1": "card-01-01",
+          "relevant_rank": 5
+        },
+        {
+          "query": "What is revision in vector search?",
+          "top1": "card-01-01",
+          "relevant_rank": 5
+        },
+        {
+          "query": "What is revision in vector search?",
+          "top1": "card-01-01",
+          "relevant_rank": 5
+        },
+        {
+          "query": "What is revision in vector search?",
+          "top1": "card-01-01",
+          "relevant_rank": 5
+        },
+        {
+          "query": "Load model weights with the safer safetensors format.",
+          "top1": "card-06-02",
+          "relevant_rank": 1
+        },
+        {
+          "query": "What is safetensors in vector search?",
+          "top1": "card-06-04",
+          "relevant_rank": 1
+        },
+        {
+          "query": "What is safetensors in vector search?",
+          "top1": "card-06-04",
+          "relevant_rank": 1
+        },
+        {
+          "query": "What is safetensors in vector search?",
+          "top1": "card-06-04",
+          "relevant_rank": 1
+        },
+        {
+          "query": "What is safetensors in vector search?",
+          "top1": "card-06-04",
+          "relevant_rank": 1
+        },
+        {
+          "query": "What is safetensors in vector search?",
+          "top1": "card-06-04",
+          "relevant_rank": 1
+        },
+        {
+          "query": "Measure retrieval quality by relevant hits among ranked candidates.",
+          "top1": "card-07-04",
+          "relevant_rank": 1
+        },
+        {
+          "query": "What is recall in vector search?",
+          "top1": "card-01-01",
+          "relevant_rank": 2
+        },
+        {
+          "query": "What is recall in vector search?",
+          "top1": "card-01-01",
+          "relevant_rank": 2
+        },
+        {
+          "query": "What is recall in vector search?",
+          "top1": "card-01-01",
+          "relevant_rank": 2
+        },
+        {
+          "query": "What is recall in vector search?",
+          "top1": "card-01-01",
+          "relevant_rank": 2
+        },
+        {
+          "query": "What is recall in vector search?",
+          "top1": "card-01-01",
+          "relevant_rank": 2
+        },
+        {
+          "query": "Reject an index when encoder settings or corpus hash differ.",
+          "top1": "card-08-02",
+          "relevant_rank": 1
+        },
+        {
+          "query": "What is fingerprint in vector search?",
+          "top1": "card-08-04",
+          "relevant_rank": 1
+        },
+        {
+          "query": "What is fingerprint in vector search?",
+          "top1": "card-08-04",
+          "relevant_rank": 1
+        },
+        {
+          "query": "What is fingerprint in vector search?",
+          "top1": "card-08-04",
+          "relevant_rank": 1
+        },
+        {
+          "query": "What is fingerprint in vector search?",
+          "top1": "card-08-04",
+          "relevant_rank": 1
+        },
+        {
+          "query": "What is fingerprint in vector search?",
+          "top1": "card-08-04",
+          "relevant_rank": 1
+        }
+      ]
+    },
+    "B/B": {
+      "recall_at_1": 0.375,
+      "recall_at_3": 0.6875,
+      "mrr": 0.5297619047619043,
+      "queries": 48,
+      "details": [
+        {
+          "query": "Find similar documents from their numerical vectors.",
+          "top1": "card-01-02",
+          "relevant_rank": 1
+        },
+        {
+          "query": "What is vector-index in vector search?",
+          "top1": "card-01-01",
+          "relevant_rank": 1
+        },
+        {
+          "query": "What is vector-index in vector search?",
+          "top1": "card-01-01",
+          "relevant_rank": 1
+        },
+        {
+          "query": "What is vector-index in vector search?",
+          "top1": "card-01-01",
+          "relevant_rank": 1
+        },
+        {
+          "query": "What is vector-index in vector search?",
+          "top1": "card-01-01",
+          "relevant_rank": 1
+        },
+        {
+          "query": "What is vector-index in vector search?",
+          "top1": "card-01-01",
+          "relevant_rank": 1
+        },
+        {
+          "query": "Use cosine distance to rank semantically close embeddings.",
+          "top1": "card-02-02",
+          "relevant_rank": 1
+        },
+        {
+          "query": "What is cosine in vector search?",
+          "top1": "card-01-04",
+          "relevant_rank": 3
+        },
+        {
+          "query": "What is cosine in vector search?",
+          "top1": "card-01-04",
+          "relevant_rank": 3
+        },
+        {
+          "query": "What is cosine in vector search?",
+          "top1": "card-01-04",
+          "relevant_rank": 3
+        },
+        {
+          "query": "What is cosine in vector search?",
+          "top1": "card-01-04",
+          "relevant_rank": 3
+        },
+        {
+          "query": "What is cosine in vector search?",
+          "top1": "card-01-04",
+          "relevant_rank": 3
+        },
+        {
+          "query": "Normalize embedding magnitude before cosine comparison.",
+          "top1": "card-03-02",
+          "relevant_rank": 1
+        },
+        {
+          "query": "What is normalization in vector search?",
+          "top1": "card-03-01",
+          "relevant_rank": 1
+        },
+        {
+          "query": "What is normalization in vector search?",
+          "top1": "card-03-01",
+          "relevant_rank": 1
+        },
+        {
+          "query": "What is normalization in vector search?",
+          "top1": "card-03-01",
+          "relevant_rank": 1
+        },
+        {
+          "query": "What is normalization in vector search?",
+          "top1": "card-03-01",
+          "relevant_rank": 1
+        },
+        {
+          "query": "What is normalization in vector search?",
+          "top1": "card-03-01",
+          "relevant_rank": 1
+        },
+        {
+          "query": "Sentence embeddings combine token states with attention masks.",
+          "top1": "card-04-02",
+          "relevant_rank": 1
+        },
+        {
+          "query": "What is pooling in vector search?",
+          "top1": "card-01-04",
+          "relevant_rank": 3
+        },
+        {
+          "query": "What is pooling in vector search?",
+          "top1": "card-01-04",
+          "relevant_rank": 3
+        },
+        {
+          "query": "What is pooling in vector search?",
+          "top1": "card-01-04",
+          "relevant_rank": 3
+        },
+        {
+          "query": "What is pooling in vector search?",
+          "top1": "card-01-04",
+          "relevant_rank": 3
+        },
+        {
+          "query": "What is pooling in vector search?",
+          "top1": "card-01-04",
+          "relevant_rank": 3
+        },
+        {
+          "query": "Pin the encoder weights to a specific model commit.",
+          "top1": "card-05-02",
+          "relevant_rank": 1
+        },
+        {
+          "query": "What is revision in vector search?",
+          "top1": "card-01-04",
+          "relevant_rank": 7
+        },
+        {
+          "query": "What is revision in vector search?",
+          "top1": "card-01-04",
+          "relevant_rank": 7
+        },
+        {
+          "query": "What is revision in vector search?",
+          "top1": "card-01-04",
+          "relevant_rank": 7
+        },
+        {
+          "query": "What is revision in vector search?",
+          "top1": "card-01-04",
+          "relevant_rank": 7
+        },
+        {
+          "query": "What is revision in vector search?",
+          "top1": "card-01-04",
+          "relevant_rank": 7
+        },
+        {
+          "query": "Load model weights with the safer safetensors format.",
+          "top1": "card-06-02",
+          "relevant_rank": 1
+        },
+        {
+          "query": "What is safetensors in vector search?",
+          "top1": "card-01-04",
+          "relevant_rank": 3
+        },
+        {
+          "query": "What is safetensors in vector search?",
+          "top1": "card-01-04",
+          "relevant_rank": 3
+        },
+        {
+          "query": "What is safetensors in vector search?",
+          "top1": "card-01-04",
+          "relevant_rank": 3
+        },
+        {
+          "query": "What is safetensors in vector search?",
+          "top1": "card-01-04",
+          "relevant_rank": 3
+        },
+        {
+          "query": "What is safetensors in vector search?",
+          "top1": "card-01-04",
+          "relevant_rank": 3
+        },
+        {
+          "query": "Measure retrieval quality by relevant hits among ranked candidates.",
+          "top1": "card-07-04",
+          "relevant_rank": 1
+        },
+        {
+          "query": "What is recall in vector search?",
+          "top1": "card-01-04",
+          "relevant_rank": 5
+        },
+        {
+          "query": "What is recall in vector search?",
+          "top1": "card-01-04",
+          "relevant_rank": 5
+        },
+        {
+          "query": "What is recall in vector search?",
+          "top1": "card-01-04",
+          "relevant_rank": 5
+        },
+        {
+          "query": "What is recall in vector search?",
+          "top1": "card-01-04",
+          "relevant_rank": 5
+        },
+        {
+          "query": "What is recall in vector search?",
+          "top1": "card-01-04",
+          "relevant_rank": 5
+        },
+        {
+          "query": "Reject an index when encoder settings or corpus hash differ.",
+          "top1": "card-08-02",
+          "relevant_rank": 1
+        },
+        {
+          "query": "What is fingerprint in vector search?",
+          "top1": "card-01-04",
+          "relevant_rank": 7
+        },
+        {
+          "query": "What is fingerprint in vector search?",
+          "top1": "card-01-04",
+          "relevant_rank": 7
+        },
+        {
+          "query": "What is fingerprint in vector search?",
+          "top1": "card-01-04",
+          "relevant_rank": 7
+        },
+        {
+          "query": "What is fingerprint in vector search?",
+          "top1": "card-01-04",
+          "relevant_rank": 7
+        },
+        {
+          "query": "What is fingerprint in vector search?",
+          "top1": "card-01-04",
+          "relevant_rank": 7
+        }
+      ]
+    },
+    "A/B": {
+      "recall_at_1": 0.10416666666666667,
+      "recall_at_3": 0.20833333333333334,
+      "mrr": 0.21083235132443354,
+      "queries": 48,
+      "details": [
+        {
+          "query": "Find similar documents from their numerical vectors.",
+          "top1": "card-04-02",
+          "relevant_rank": 7
+        },
+        {
+          "query": "What is vector-index in vector search?",
+          "top1": "card-04-04",
+          "relevant_rank": 5
+        },
+        {
+          "query": "What is vector-index in vector search?",
+          "top1": "card-04-04",
+          "relevant_rank": 5
+        },
+        {
+          "query": "What is vector-index in vector search?",
+          "top1": "card-04-04",
+          "relevant_rank": 5
+        },
+        {
+          "query": "What is vector-index in vector search?",
+          "top1": "card-04-04",
+          "relevant_rank": 5
+        },
+        {
+          "query": "What is vector-index in vector search?",
+          "top1": "card-04-04",
+          "relevant_rank": 5
+        },
+        {
+          "query": "Use cosine distance to rank semantically close embeddings.",
+          "top1": "card-01-01",
+          "relevant_rank": 7
+        },
+        {
+          "query": "What is cosine in vector search?",
+          "top1": "card-06-01",
+          "relevant_rank": 16
+        },
+        {
+          "query": "What is cosine in vector search?",
+          "top1": "card-06-01",
+          "relevant_rank": 16
+        },
+        {
+          "query": "What is cosine in vector search?",
+          "top1": "card-06-01",
+          "relevant_rank": 16
+        },
+        {
+          "query": "What is cosine in vector search?",
+          "top1": "card-06-01",
+          "relevant_rank": 16
+        },
+        {
+          "query": "What is cosine in vector search?",
+          "top1": "card-06-01",
+          "relevant_rank": 16
+        },
+        {
+          "query": "Normalize embedding magnitude before cosine comparison.",
+          "top1": "card-01-01",
+          "relevant_rank": 13
+        },
+        {
+          "query": "What is normalization in vector search?",
+          "top1": "card-06-01",
+          "relevant_rank": 25
+        },
+        {
+          "query": "What is normalization in vector search?",
+          "top1": "card-06-01",
+          "relevant_rank": 25
+        },
+        {
+          "query": "What is normalization in vector search?",
+          "top1": "card-06-01",
+          "relevant_rank": 25
+        },
+        {
+          "query": "What is normalization in vector search?",
+          "top1": "card-06-01",
+          "relevant_rank": 25
+        },
+        {
+          "query": "What is normalization in vector search?",
+          "top1": "card-06-01",
+          "relevant_rank": 25
+        },
+        {
+          "query": "Sentence embeddings combine token states with attention masks.",
+          "top1": "card-03-01",
+          "relevant_rank": 19
+        },
+        {
+          "query": "What is pooling in vector search?",
+          "top1": "card-06-01",
+          "relevant_rank": 2
+        },
+        {
+          "query": "What is pooling in vector search?",
+          "top1": "card-06-01",
+          "relevant_rank": 2
+        },
+        {
+          "query": "What is pooling in vector search?",
+          "top1": "card-06-01",
+          "relevant_rank": 2
+        },
+        {
+          "query": "What is pooling in vector search?",
+          "top1": "card-06-01",
+          "relevant_rank": 2
+        },
+        {
+          "query": "What is pooling in vector search?",
+          "top1": "card-06-01",
+          "relevant_rank": 2
+        },
+        {
+          "query": "Pin the encoder weights to a specific model commit.",
+          "top1": "card-04-05",
+          "relevant_rank": 14
+        },
+        {
+          "query": "What is revision in vector search?",
+          "top1": "card-06-01",
+          "relevant_rank": 28
+        },
+        {
+          "query": "What is revision in vector search?",
+          "top1": "card-06-01",
+          "relevant_rank": 28
+        },
+        {
+          "query": "What is revision in vector search?",
+          "top1": "card-06-01",
+          "relevant_rank": 28
+        },
+        {
+          "query": "What is revision in vector search?",
+          "top1": "card-06-01",
+          "relevant_rank": 28
+        },
+        {
+          "query": "What is revision in vector search?",
+          "top1": "card-06-01",
+          "relevant_rank": 28
+        },
+        {
+          "query": "Load model weights with the safer safetensors format.",
+          "top1": "card-04-06",
+          "relevant_rank": 9
+        },
+        {
+          "query": "What is safetensors in vector search?",
+          "top1": "card-06-01",
+          "relevant_rank": 1
+        },
+        {
+          "query": "What is safetensors in vector search?",
+          "top1": "card-06-01",
+          "relevant_rank": 1
+        },
+        {
+          "query": "What is safetensors in vector search?",
+          "top1": "card-06-01",
+          "relevant_rank": 1
+        },
+        {
+          "query": "What is safetensors in vector search?",
+          "top1": "card-06-01",
+          "relevant_rank": 1
+        },
+        {
+          "query": "What is safetensors in vector search?",
+          "top1": "card-06-01",
+          "relevant_rank": 1
+        },
+        {
+          "query": "Measure retrieval quality by relevant hits among ranked candidates.",
+          "top1": "card-06-01",
+          "relevant_rank": 37
+        },
+        {
+          "query": "What is recall in vector search?",
+          "top1": "card-06-01",
+          "relevant_rank": 37
+        },
+        {
+          "query": "What is recall in vector search?",
+          "top1": "card-06-01",
+          "relevant_rank": 37
+        },
+        {
+          "query": "What is recall in vector search?",
+          "top1": "card-06-01",
+          "relevant_rank": 37
+        },
+        {
+          "query": "What is recall in vector search?",
+          "top1": "card-06-01",
+          "relevant_rank": 37
+        },
+        {
+          "query": "What is recall in vector search?",
+          "top1": "card-06-01",
+          "relevant_rank": 37
+        },
+        {
+          "query": "Reject an index when encoder settings or corpus hash differ.",
+          "top1": "card-04-05",
+          "relevant_rank": 19
+        },
+        {
+          "query": "What is fingerprint in vector search?",
+          "top1": "card-06-01",
+          "relevant_rank": 43
+        },
+        {
+          "query": "What is fingerprint in vector search?",
+          "top1": "card-06-01",
+          "relevant_rank": 43
+        },
+        {
+          "query": "What is fingerprint in vector search?",
+          "top1": "card-06-01",
+          "relevant_rank": 43
+        },
+        {
+          "query": "What is fingerprint in vector search?",
+          "top1": "card-06-01",
+          "relevant_rank": 43
+        },
+        {
+          "query": "What is fingerprint in vector search?",
+          "top1": "card-06-01",
+          "relevant_rank": 43
+        }
+      ]
+    }
+  },
+  "manifests": {
+    "A": {
+      "model": "sentence-transformers/all-MiniLM-L6-v2",
+      "revision": "08b0509821a5f27c1977448d324e48f1d3c9bcef",
+      "pooling": "mean-mask",
+      "normalization": "l2",
+      "metric": "cosine",
+      "corpus_sha256": "b47d050d9893799dec97eaf9dd4f297af5813593d33055add81c0f39a0392763",
+      "dimension": 384
+    },
+    "B": {
+      "model": "sentence-transformers/paraphrase-MiniLM-L3-v2",
+      "revision": "4056ec5a34457110fd02a60216d646e012dbd988",
+      "pooling": "mean-mask",
+      "normalization": "l2",
+      "metric": "cosine",
+      "corpus_sha256": "b47d050d9893799dec97eaf9dd4f297af5813593d33055add81c0f39a0392763",
+      "dimension": 384
+    }
+  },
+  "compatibility_A_index_B_query": {
+    "compatible": false,
+    "mismatches": [
+      {
+        "field": "model",
+        "index": "sentence-transformers/all-MiniLM-L6-v2",
+        "query": "sentence-transformers/paraphrase-MiniLM-L3-v2"
+      },
+      {
+        "field": "revision",
+        "index": "08b0509821a5f27c1977448d324e48f1d3c9bcef",
+        "query": "4056ec5a34457110fd02a60216d646e012dbd988"
+      }
+    ],
+    "message": "Blocked: fingerprint mismatch (model, revision)."
+  }
+}

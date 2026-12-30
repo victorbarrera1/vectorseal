@@ -1,0 +1,773 @@
+{
+  "license": "CC0-1.0",
+  "records": [
+    {
+      "id": "card-01-01",
+      "text": "vector-index A vector index stores embeddings for fast nearest-neighbor search.",
+      "labels": [
+        "vector-index"
+      ],
+      "query": "Find similar documents from their numerical vectors.",
+      "relevant_ids": [
+        "card-01-01",
+        "card-01-02",
+        "card-01-03",
+        "card-01-04",
+        "card-01-05",
+        "card-01-06"
+      ]
+    },
+    {
+      "id": "card-01-02",
+      "text": "How does vector-index? Find similar documents from their numerical vectors.",
+      "labels": [
+        "vector-index"
+      ],
+      "query": "What is vector-index in vector search?",
+      "relevant_ids": [
+        "card-01-01",
+        "card-01-02",
+        "card-01-03",
+        "card-01-04",
+        "card-01-05",
+        "card-01-06"
+      ]
+    },
+    {
+      "id": "card-01-03",
+      "text": "Explain vector-index: A vector index stores embeddings for fast nearest-neighbor search.",
+      "labels": [
+        "vector-index"
+      ],
+      "query": "What is vector-index in vector search?",
+      "relevant_ids": [
+        "card-01-01",
+        "card-01-02",
+        "card-01-03",
+        "card-01-04",
+        "card-01-05",
+        "card-01-06"
+      ]
+    },
+    {
+      "id": "card-01-04",
+      "text": "In retrieval, vector-index. Find similar documents from their numerical vectors.",
+      "labels": [
+        "vector-index"
+      ],
+      "query": "What is vector-index in vector search?",
+      "relevant_ids": [
+        "card-01-01",
+        "card-01-02",
+        "card-01-03",
+        "card-01-04",
+        "card-01-05",
+        "card-01-06"
+      ]
+    },
+    {
+      "id": "card-01-05",
+      "text": "Embedding note about vector-index. A vector index stores embeddings for fast nearest-neighbor search.",
+      "labels": [
+        "vector-index"
+      ],
+      "query": "What is vector-index in vector search?",
+      "relevant_ids": [
+        "card-01-01",
+        "card-01-02",
+        "card-01-03",
+        "card-01-04",
+        "card-01-05",
+        "card-01-06"
+      ]
+    },
+    {
+      "id": "card-01-06",
+      "text": "For search systems, vector-index; Find similar documents from their numerical vectors.",
+      "labels": [
+        "vector-index"
+      ],
+      "query": "What is vector-index in vector search?",
+      "relevant_ids": [
+        "card-01-01",
+        "card-01-02",
+        "card-01-03",
+        "card-01-04",
+        "card-01-05",
+        "card-01-06"
+      ]
+    },
+    {
+      "id": "card-02-01",
+      "text": "cosine Cosine similarity compares the angle between two vectors.",
+      "labels": [
+        "cosine"
+      ],
+      "query": "Use cosine distance to rank semantically close embeddings.",
+      "relevant_ids": [
+        "card-02-01",
+        "card-02-02",
+        "card-02-03",
+        "card-02-04",
+        "card-02-05",
+        "card-02-06"
+      ]
+    },
+    {
+      "id": "card-02-02",
+      "text": "How does cosine? Use cosine distance to rank semantically close embeddings.",
+      "labels": [
+        "cosine"
+      ],
+      "query": "What is cosine in vector search?",
+      "relevant_ids": [
+        "card-02-01",
+        "card-02-02",
+        "card-02-03",
+        "card-02-04",
+        "card-02-05",
+        "card-02-06"
+      ]
+    },
+    {
+      "id": "card-02-03",
+      "text": "Explain cosine: Cosine similarity compares the angle between two vectors.",
+      "labels": [
+        "cosine"
+      ],
+      "query": "What is cosine in vector search?",
+      "relevant_ids": [
+        "card-02-01",
+        "card-02-02",
+        "card-02-03",
+        "card-02-04",
+        "card-02-05",
+        "card-02-06"
+      ]
+    },
+    {
+      "id": "card-02-04",
+      "text": "In retrieval, cosine. Use cosine distance to rank semantically close embeddings.",
+      "labels": [
+        "cosine"
+      ],
+      "query": "What is cosine in vector search?",
+      "relevant_ids": [
+        "card-02-01",
+        "card-02-02",
+        "card-02-03",
+        "card-02-04",
+        "card-02-05",
+        "card-02-06"
+      ]
+    },
+    {
+      "id": "card-02-05",
+      "text": "Embedding note about cosine. Cosine similarity compares the angle between two vectors.",
+      "labels": [
+        "cosine"
+      ],
+      "query": "What is cosine in vector search?",
+      "relevant_ids": [
+        "card-02-01",
+        "card-02-02",
+        "card-02-03",
+        "card-02-04",
+        "card-02-05",
+        "card-02-06"
+      ]
+    },
+    {
+      "id": "card-02-06",
+      "text": "For search systems, cosine; Use cosine distance to rank semantically close embeddings.",
+      "labels": [
+        "cosine"
+      ],
+      "query": "What is cosine in vector search?",
+      "relevant_ids": [
+        "card-02-01",
+        "card-02-02",
+        "card-02-03",
+        "card-02-04",
+        "card-02-05",
+        "card-02-06"
+      ]
+    },
+    {
+      "id": "card-03-01",
+      "text": "normalization L2 normalization scales vectors to unit length.",
+      "labels": [
+        "normalization"
+      ],
+      "query": "Normalize embedding magnitude before cosine comparison.",
+      "relevant_ids": [
+        "card-03-01",
+        "card-03-02",
+        "card-03-03",
+        "card-03-04",
+        "card-03-05",
+        "card-03-06"
+      ]
+    },
+    {
+      "id": "card-03-02",
+      "text": "How does normalization? Normalize embedding magnitude before cosine comparison.",
+      "labels": [
+        "normalization"
+      ],
+      "query": "What is normalization in vector search?",
+      "relevant_ids": [
+        "card-03-01",
+        "card-03-02",
+        "card-03-03",
+        "card-03-04",
+        "card-03-05",
+        "card-03-06"
+      ]
+    },
+    {
+      "id": "card-03-03",
+      "text": "Explain normalization: L2 normalization scales vectors to unit length.",
+      "labels": [
+        "normalization"
+      ],
+      "query": "What is normalization in vector search?",
+      "relevant_ids": [
+        "card-03-01",
+        "card-03-02",
+        "card-03-03",
+        "card-03-04",
+        "card-03-05",
+        "card-03-06"
+      ]
+    },
+    {
+      "id": "card-03-04",
+      "text": "In retrieval, normalization. Normalize embedding magnitude before cosine comparison.",
+      "labels": [
+        "normalization"
+      ],
+      "query": "What is normalization in vector search?",
+      "relevant_ids": [
+        "card-03-01",
+        "card-03-02",
+        "card-03-03",
+        "card-03-04",
+        "card-03-05",
+        "card-03-06"
+      ]
+    },
+    {
+      "id": "card-03-05",
+      "text": "Embedding note about normalization. L2 normalization scales vectors to unit length.",
+      "labels": [
+        "normalization"
+      ],
+      "query": "What is normalization in vector search?",
+      "relevant_ids": [
+        "card-03-01",
+        "card-03-02",
+        "card-03-03",
+        "card-03-04",
+        "card-03-05",
+        "card-03-06"
+      ]
+    },
+    {
+      "id": "card-03-06",
+      "text": "For search systems, normalization; Normalize embedding magnitude before cosine comparison.",
+      "labels": [
+        "normalization"
+      ],
+      "query": "What is normalization in vector search?",
+      "relevant_ids": [
+        "card-03-01",
+        "card-03-02",
+        "card-03-03",
+        "card-03-04",
+        "card-03-05",
+        "card-03-06"
+      ]
+    },
+    {
+      "id": "card-04-01",
+      "text": "pooling Mean pooling averages token representations into one sentence vector.",
+      "labels": [
+        "pooling"
+      ],
+      "query": "Sentence embeddings combine token states with attention masks.",
+      "relevant_ids": [
+        "card-04-01",
+        "card-04-02",
+        "card-04-03",
+        "card-04-04",
+        "card-04-05",
+        "card-04-06"
+      ]
+    },
+    {
+      "id": "card-04-02",
+      "text": "How does pooling? Sentence embeddings combine token states with attention masks.",
+      "labels": [
+        "pooling"
+      ],
+      "query": "What is pooling in vector search?",
+      "relevant_ids": [
+        "card-04-01",
+        "card-04-02",
+        "card-04-03",
+        "card-04-04",
+        "card-04-05",
+        "card-04-06"
+      ]
+    },
+    {
+      "id": "card-04-03",
+      "text": "Explain pooling: Mean pooling averages token representations into one sentence vector.",
+      "labels": [
+        "pooling"
+      ],
+      "query": "What is pooling in vector search?",
+      "relevant_ids": [
+        "card-04-01",
+        "card-04-02",
+        "card-04-03",
+        "card-04-04",
+        "card-04-05",
+        "card-04-06"
+      ]
+    },
+    {
+      "id": "card-04-04",
+      "text": "In retrieval, pooling. Sentence embeddings combine token states with attention masks.",
+      "labels": [
+        "pooling"
+      ],
+      "query": "What is pooling in vector search?",
+      "relevant_ids": [
+        "card-04-01",
+        "card-04-02",
+        "card-04-03",
+        "card-04-04",
+        "card-04-05",
+        "card-04-06"
+      ]
+    },
+    {
+      "id": "card-04-05",
+      "text": "Embedding note about pooling. Mean pooling averages token representations into one sentence vector.",
+      "labels": [
+        "pooling"
+      ],
+      "query": "What is pooling in vector search?",
+      "relevant_ids": [
+        "card-04-01",
+        "card-04-02",
+        "card-04-03",
+        "card-04-04",
+        "card-04-05",
+        "card-04-06"
+      ]
+    },
+    {
+      "id": "card-04-06",
+      "text": "For search systems, pooling; Sentence embeddings combine token states with attention masks.",
+      "labels": [
+        "pooling"
+      ],
+      "query": "What is pooling in vector search?",
+      "relevant_ids": [
+        "card-04-01",
+        "card-04-02",
+        "card-04-03",
+        "card-04-04",
+        "card-04-05",
+        "card-04-06"
+      ]
+    },
+    {
+      "id": "card-05-01",
+      "text": "revision A model revision pins an immutable repository commit.",
+      "labels": [
+        "revision"
+      ],
+      "query": "Pin the encoder weights to a specific model commit.",
+      "relevant_ids": [
+        "card-05-01",
+        "card-05-02",
+        "card-05-03",
+        "card-05-04",
+        "card-05-05",
+        "card-05-06"
+      ]
+    },
+    {
+      "id": "card-05-02",
+      "text": "How does revision? Pin the encoder weights to a specific model commit.",
+      "labels": [
+        "revision"
+      ],
+      "query": "What is revision in vector search?",
+      "relevant_ids": [
+        "card-05-01",
+        "card-05-02",
+        "card-05-03",
+        "card-05-04",
+        "card-05-05",
+        "card-05-06"
+      ]
+    },
+    {
+      "id": "card-05-03",
+      "text": "Explain revision: A model revision pins an immutable repository commit.",
+      "labels": [
+        "revision"
+      ],
+      "query": "What is revision in vector search?",
+      "relevant_ids": [
+        "card-05-01",
+        "card-05-02",
+        "card-05-03",
+        "card-05-04",
+        "card-05-05",
+        "card-05-06"
+      ]
+    },
+    {
+      "id": "card-05-04",
+      "text": "In retrieval, revision. Pin the encoder weights to a specific model commit.",
+      "labels": [
+        "revision"
+      ],
+      "query": "What is revision in vector search?",
+      "relevant_ids": [
+        "card-05-01",
+        "card-05-02",
+        "card-05-03",
+        "card-05-04",
+        "card-05-05",
+        "card-05-06"
+      ]
+    },
+    {
+      "id": "card-05-05",
+      "text": "Embedding note about revision. A model revision pins an immutable repository commit.",
+      "labels": [
+        "revision"
+      ],
+      "query": "What is revision in vector search?",
+      "relevant_ids": [
+        "card-05-01",
+        "card-05-02",
+        "card-05-03",
+        "card-05-04",
+        "card-05-05",
+        "card-05-06"
+      ]
+    },
+    {
+      "id": "card-05-06",
+      "text": "For search systems, revision; Pin the encoder weights to a specific model commit.",
+      "labels": [
+        "revision"
+      ],
+      "query": "What is revision in vector search?",
+      "relevant_ids": [
+        "card-05-01",
+        "card-05-02",
+        "card-05-03",
+        "card-05-04",
+        "card-05-05",
+        "card-05-06"
+      ]
+    },
+    {
+      "id": "card-06-01",
+      "text": "safetensors Safetensors stores tensor weights without pickle execution.",
+      "labels": [
+        "safetensors"
+      ],
+      "query": "Load model weights with the safer safetensors format.",
+      "relevant_ids": [
+        "card-06-01",
+        "card-06-02",
+        "card-06-03",
+        "card-06-04",
+        "card-06-05",
+        "card-06-06"
+      ]
+    },
+    {
+      "id": "card-06-02",
+      "text": "How does safetensors? Load model weights with the safer safetensors format.",
+      "labels": [
+        "safetensors"
+      ],
+      "query": "What is safetensors in vector search?",
+      "relevant_ids": [
+        "card-06-01",
+        "card-06-02",
+        "card-06-03",
+        "card-06-04",
+        "card-06-05",
+        "card-06-06"
+      ]
+    },
+    {
+      "id": "card-06-03",
+      "text": "Explain safetensors: Safetensors stores tensor weights without pickle execution.",
+      "labels": [
+        "safetensors"
+      ],
+      "query": "What is safetensors in vector search?",
+      "relevant_ids": [
+        "card-06-01",
+        "card-06-02",
+        "card-06-03",
+        "card-06-04",
+        "card-06-05",
+        "card-06-06"
+      ]
+    },
+    {
+      "id": "card-06-04",
+      "text": "In retrieval, safetensors. Load model weights with the safer safetensors format.",
+      "labels": [
+        "safetensors"
+      ],
+      "query": "What is safetensors in vector search?",
+      "relevant_ids": [
+        "card-06-01",
+        "card-06-02",
+        "card-06-03",
+        "card-06-04",
+        "card-06-05",
+        "card-06-06"
+      ]
+    },
+    {
+      "id": "card-06-05",
+      "text": "Embedding note about safetensors. Safetensors stores tensor weights without pickle execution.",
+      "labels": [
+        "safetensors"
+      ],
+      "query": "What is safetensors in vector search?",
+      "relevant_ids": [
+        "card-06-01",
+        "card-06-02",
+        "card-06-03",
+        "card-06-04",
+        "card-06-05",
+        "card-06-06"
+      ]
+    },
+    {
+      "id": "card-06-06",
+      "text": "For search systems, safetensors; Load model weights with the safer safetensors format.",
+      "labels": [
+        "safetensors"
+      ],
+      "query": "What is safetensors in vector search?",
+      "relevant_ids": [
+        "card-06-01",
+        "card-06-02",
+        "card-06-03",
+        "card-06-04",
+        "card-06-05",
+        "card-06-06"
+      ]
+    },
+    {
+      "id": "card-07-01",
+      "text": "recall Recall at k checks whether a relevant result appears in top k.",
+      "labels": [
+        "recall"
+      ],
+      "query": "Measure retrieval quality by relevant hits among ranked candidates.",
+      "relevant_ids": [
+        "card-07-01",
+        "card-07-02",
+        "card-07-03",
+        "card-07-04",
+        "card-07-05",
+        "card-07-06"
+      ]
+    },
+    {
+      "id": "card-07-02",
+      "text": "How does recall? Measure retrieval quality by relevant hits among ranked candidates.",
+      "labels": [
+        "recall"
+      ],
+      "query": "What is recall in vector search?",
+      "relevant_ids": [
+        "card-07-01",
+        "card-07-02",
+        "card-07-03",
+        "card-07-04",
+        "card-07-05",
+        "card-07-06"
+      ]
+    },
+    {
+      "id": "card-07-03",
+      "text": "Explain recall: Recall at k checks whether a relevant result appears in top k.",
+      "labels": [
+        "recall"
+      ],
+      "query": "What is recall in vector search?",
+      "relevant_ids": [
+        "card-07-01",
+        "card-07-02",
+        "card-07-03",
+        "card-07-04",
+        "card-07-05",
+        "card-07-06"
+      ]
+    },
+    {
+      "id": "card-07-04",
+      "text": "In retrieval, recall. Measure retrieval quality by relevant hits among ranked candidates.",
+      "labels": [
+        "recall"
+      ],
+      "query": "What is recall in vector search?",
+      "relevant_ids": [
+        "card-07-01",
+        "card-07-02",
+        "card-07-03",
+        "card-07-04",
+        "card-07-05",
+        "card-07-06"
+      ]
+    },
+    {
+      "id": "card-07-05",
+      "text": "Embedding note about recall. Recall at k checks whether a relevant result appears in top k.",
+      "labels": [
+        "recall"
+      ],
+      "query": "What is recall in vector search?",
+      "relevant_ids": [
+        "card-07-01",
+        "card-07-02",
+        "card-07-03",
+        "card-07-04",
+        "card-07-05",
+        "card-07-06"
+      ]
+    },
+    {
+      "id": "card-07-06",
+      "text": "For search systems, recall; Measure retrieval quality by relevant hits among ranked candidates.",
+      "labels": [
+        "recall"
+      ],
+      "query": "What is recall in vector search?",
+      "relevant_ids": [
+        "card-07-01",
+        "card-07-02",
+        "card-07-03",
+        "card-07-04",
+        "card-07-05",
+        "card-07-06"
+      ]
+    },
+    {
+      "id": "card-08-01",
+      "text": "fingerprint An index fingerprint records how its vectors were created.",
+      "labels": [
+        "fingerprint"
+      ],
+      "query": "Reject an index when encoder settings or corpus hash differ.",
+      "relevant_ids": [
+        "card-08-01",
+        "card-08-02",
+        "card-08-03",
+        "card-08-04",
+        "card-08-05",
+        "card-08-06"
+      ]
+    },
+    {
+      "id": "card-08-02",
+      "text": "How does fingerprint? Reject an index when encoder settings or corpus hash differ.",
+      "labels": [
+        "fingerprint"
+      ],
+      "query": "What is fingerprint in vector search?",
+      "relevant_ids": [
+        "card-08-01",
+        "card-08-02",
+        "card-08-03",
+        "card-08-04",
+        "card-08-05",
+        "card-08-06"
+      ]
+    },
+    {
+      "id": "card-08-03",
+      "text": "Explain fingerprint: An index fingerprint records how its vectors were created.",
+      "labels": [
+        "fingerprint"
+      ],
+      "query": "What is fingerprint in vector search?",
+      "relevant_ids": [
+        "card-08-01",
+        "card-08-02",
+        "card-08-03",
+        "card-08-04",
+        "card-08-05",
+        "card-08-06"
+      ]
+    },
+    {
+      "id": "card-08-04",
+      "text": "In retrieval, fingerprint. Reject an index when encoder settings or corpus hash differ.",
+      "labels": [
+        "fingerprint"
+      ],
+      "query": "What is fingerprint in vector search?",
+      "relevant_ids": [
+        "card-08-01",
+        "card-08-02",
+        "card-08-03",
+        "card-08-04",
+        "card-08-05",
+        "card-08-06"
+      ]
+    },
+    {
+      "id": "card-08-05",
+      "text": "Embedding note about fingerprint. An index fingerprint records how its vectors were created.",
+      "labels": [
+        "fingerprint"
+      ],
+      "query": "What is fingerprint in vector search?",
+      "relevant_ids": [
+        "card-08-01",
+        "card-08-02",
+        "card-08-03",
+        "card-08-04",
+        "card-08-05",
+        "card-08-06"
+      ]
+    },
+    {
+      "id": "card-08-06",
+      "text": "For search systems, fingerprint; Reject an index when encoder settings or corpus hash differ.",
+      "labels": [
+        "fingerprint"
+      ],
+      "query": "What is fingerprint in vector search?",
+      "relevant_ids": [
+        "card-08-01",
+        "card-08-02",
+        "card-08-03",
+        "card-08-04",
+        "card-08-05",
+        "card-08-06"
+      ]
+    }
+  ]
+}
